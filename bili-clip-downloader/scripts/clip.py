@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""clip-video: inspect, locate by timed text, or save verified excerpts."""
+"""bili-clip-downloader: inspect, locate by timed text, or save verified excerpts."""
 import argparse
 import contextlib
 import errno
@@ -26,7 +26,7 @@ def size_arg(value):
 
 def arguments(argv):
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--version',action='version',version='clip-video '+VERSION)
+    p.add_argument('--version',action='version',version='bili-clip-downloader '+VERSION)
     p.add_argument('action',choices=('inspect','locate','plan','cut'))
     p.add_argument('input',help='BV, Bilibili URL, direct MP4 URL, local file or subtitle file')
     p.add_argument('--clip',action='append',default=[],metavar='START-END')

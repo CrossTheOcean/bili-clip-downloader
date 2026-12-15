@@ -1,0 +1,4 @@
+interface:
+  display_name: "B站视频片段下载助手"
+  short_description: "按时间或字幕下载 B 站片段，默认保留原编码，也支持 MP4 直链和本地视频。"
+  default_prompt: "请用 $bili-clip-downloader 从这条 B 站视频中下载指定片段，并核对时长和音画质量。"

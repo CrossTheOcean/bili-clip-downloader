@@ -223,7 +223,7 @@ class Choices(unittest.TestCase):
 
     def test_drive(self):
         with self.assertRaisesRegex(mr.Failure, '本地文件不存在'):
-            source.identify(r'D:\nonexistent-clip-video-test\missing.mp4')
+            source.identify(r'D:\nonexistent-bili-clip-downloader-test\missing.mp4')
 
     def test_auto_and_manual_captions(self):
         auto = {'zh-CN':[dict(ext='srt', data='generated')]}

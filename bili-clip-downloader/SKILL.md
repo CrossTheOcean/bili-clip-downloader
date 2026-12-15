@@ -1,13 +1,13 @@
 ---
-name: clip-video
-description: 按时间或字幕内容下载有权保存的哔哩哔哩（B 站、BV、b23.tv）普通投稿片段、MP4/MOV 直链片段，或剪取本地视频。适用于“只下载这一段”“剪出讲某主题的部分”“第 2 P 从 03:10 到 04:35”“前后各留 10 秒”“多个时间段分别保存”。支持预估流量和耗时、保留原编码、受控重试与音画验收。Use for timed video clips and caption-guided excerpts.
+name: bili-clip-downloader
+description: 按时间或字幕内容下载有权保存的哔哩哔哩（Bilibili、B站、B 站、BV、b23.tv）普通投稿片段、MP4/MOV 直链片段，或剪取本地视频。适用于“只下载这一段”“剪出讲某主题的部分”“第 2 P 从 03:10 到 04:35”“前后各留 10 秒”“多个时间段分别保存”。支持预估流量和耗时、保留原编码、受控重试与音画验收。Download a Bilibili video clip by timestamp or subtitle, or trim local videos and direct MP4 links.
 ---
 
-# 视频片段下载 V1.1.1
+# B站视频片段下载助手 · Bili Clip Downloader V1.1.1
 
 在本机运行。示例中的 SKILL_DIR 指本文件所在的绝对目录。使用 Python 3.9+（按环境用 python3、python 或 Windows 的 py -3）、支持 -fps_mode 的 FFmpeg 和配套 ffprobe。解析 B 站另需 yt-dlp。缺工具时说明缺项，勿擅自安装。
 
-安装、升级、对照实验、排错或有多个副本时，先运行 `python3 "SKILL_DIR/scripts/clip.py" --version`，核实输出为 clip-video 1.1.1。日常查看 JSON 的 version 即可。只调用本目录下的脚本。
+安装、升级、对照实验、排错或有多个副本时，先运行 `python3 "SKILL_DIR/scripts/clip.py" --version`，核实输出为 bili-clip-downloader 1.1.1。日常查看 JSON 的 version 即可。只调用本目录下的脚本。
 
 ## 确定下一步
 
