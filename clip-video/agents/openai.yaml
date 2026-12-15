@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频片段下载"
+  short_description: "按时间或字幕截取 B 站、MP4 直链及本地视频，保留原始音画并核验片段"
+  default_prompt: "请用 $clip-video 从这条视频里保存我指定的片段，并核对时间和音画规格。"
