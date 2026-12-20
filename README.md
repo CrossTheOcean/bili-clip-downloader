@@ -6,7 +6,7 @@
 >
 > Download exactly the part of a Bilibili video you need.
 
-[下载 v1.1.1 安装包](https://github.com/CrossTheOcean/bili-clip-downloader/releases/download/v1.1.1/bili-clip-downloader-v1.1.1.zip) · [发布说明](https://github.com/CrossTheOcean/bili-clip-downloader/releases/tag/v1.1.1) · [参数和回执](bili-clip-downloader/references/reference.md) · [English](#english) · [MIT](LICENSE)
+[下载 v1.1.1 安装包](https://github.com/CrossTheOcean/bili-clip-downloader/releases/download/v1.1.1/bili-clip-downloader-v1.1.1.zip) · [发布说明](https://github.com/CrossTheOcean/bili-clip-downloader/releases/tag/v1.1.1) · [参数和回执](bili-clip-downloader/references/reference.md) · [English](#english) · [MITNC-1.0](LICENSE)
 
 在 WorkBuddy 等支持本地脚本的智能体里，贴上 B 站链接，告诉它你想要哪一段。
 
@@ -86,6 +86,6 @@ The default mode copies the original streams and checks each MP4 by decoding it 
 
 ## 许可证
 
-本项目的代码和配套文档（含 v1.1.1）采用 [MIT 许可证](LICENSE)，版权署名为 © 2026 CrossTheOcean。允许使用、修改、再分发和商用。分发软件副本或其中的实质性部分时，请一并保留版权声明和许可声明。
+本仓库当前版本的原创代码和配套文档采用 [MITNC-1.0（MIT + NO CLAUDE）](LICENSE)，版权署名为 © 2026 CrossTheOcean。使用、修改、再分发和商用须遵守许可证中的排除条款和声明保留要求。此前按 MIT 发布的 v1.1.1 等历史版本继续适用其原有许可。
 
 本项目调用本机安装的 [yt-dlp](https://github.com/yt-dlp/yt-dlp#licensing) 和 [FFmpeg / ffprobe](https://ffmpeg.org/legal.html)，安装包不含这些工具。它们各自的许可证继续适用。本项目的许可不授予任何视频、音频或字幕的使用权。
